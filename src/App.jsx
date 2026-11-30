@@ -290,7 +290,7 @@ const POSTS = [
   { tag: "REASON #55", headline: "DJT SIGNED AN EXECUTIVE ORDER 'GUARANTEEING FAIR BANKING FOR ALL AMERICANS' — ENDING POLITICALLY MOTIVATED DEBANKING", body: "This comes as a complete U-turn from previous policies including Operation Chokepoint 2.0, which saw crypto businesses and individuals debanked or refused service." },
   { tag: "REASON #56", headline: "CAPITULATION EVENTS — WHEN BILLIONS IN LOSSES ARE REALISED IN DAYS — HAVE HISTORICALLY MARKED MAJOR BOTTOMS. WEAK HANDS OUT, STRONG HANDS IN.", body: "The rotation of supply from weak hands to conviction investors has historically marked the beginning of the next leg up." },
   { tag: "REASON #57", headline: "WHEN THE CRYPTO FEAR & GREED INDEX HITS 'EXTREME FEAR', BTC HAS USUALLY BEEN HIGHER 12 MONTHS LATER", body: "Markets are driven by emotion. When the crowd panics and sells, the smart money accumulates. Fear is temporary. Fundamentals are permanent." },
-  { tag: "REASON #58", headline: "US SPOT BITCOIN ETFS HAVE TAKEN IN ~$53 BILLION OF NET INFLOWS SINCE JAN 2024 — LONG-TERM INVESTORS ARE NOT LEAVING", body: "Even after months of redemptions during the 2026 drawdown, the net position remains overwhelmingly positive. Speculators trim. Conviction holders add." },
+  { tag: "REASON #58", headline: "US SPOT BITCOIN ETFS HAVE TAKEN IN ~$51 BILLION OF NET INFLOWS SINCE JAN 2024 — LONG-TERM INVESTORS ARE NOT LEAVING", body: "Even after months of redemptions during the 2026 drawdown, the net position remains overwhelmingly positive. Speculators trim. Conviction holders add." },
   { tag: "REASON #59", headline: "THE CFTC HAS PACKED ITS INNOVATION ADVISORY COMMITTEE WITH 35 MEMBERS INCLUDING CEOS OF COINBASE, RIPPLE AND GEMINI", body: "The most powerful commodity regulator in the world is building crypto into its infrastructure. This is not the behaviour of a government about to ban anything." },
   { tag: "REASON #60", headline: "THE FEDERAL RESERVE PUBLISHED A WORKING PAPER PROPOSING CRYPTO BE TREATED AS A DISTINCT ASSET CLASS FOR MARGIN REQUIREMENTS", body: "The Fed is acknowledging crypto's maturity at the institutional level. Separate margin frameworks mean they expect it to be a permanent part of the financial system." },
   { tag: "REASON #61", headline: "BTC FELL OVER 50% FROM ITS OCT 2025 ATH IN 2026 — EVERY CYCLE HAS HAD A DRAWDOWN LIKE THIS. EVERY PREVIOUS ONE RECOVERED AND EXCEEDED THE OLD HIGH.", body: "2011: -93%. 2014: -86%. 2018: -84%. 2022: -77%. The pattern is undefeated across 4 previous cycles. Zoom out." },
@@ -400,7 +400,7 @@ const POSTS = [
   { tag: "REASON #165", headline: "BITCOIN IS THE ONLY ASSET WHERE EVERY HOLDER'S INCENTIVES ARE PERFECTLY ALIGNED — MY SUCCESS IS YOUR SUCCESS", body: "In stocks, insiders dump on retail. In real estate, your gain is your neighbour's loss. In Bitcoin, every holder benefits from every other holder's conviction." },
   { tag: "REASON #166", headline: "THE INTERNET GAVE US FREEDOM OF INFORMATION. BITCOIN GIVES US FREEDOM OF VALUE. THE REVOLUTION ISN'T COMING — IT'S HERE.", body: "Email disrupted postal services. Streaming disrupted media. Bitcoin disrupts money itself. The most fundamental layer of human coordination." },
   { tag: "REASON #167", headline: "BITCOIN MINING IS TURNING LANDFILL METHANE INTO REVENUE AND REDUCING GREENHOUSE GAS EMISSIONS SIMULTANEOUSLY", body: "Landfills emit methane 80x more harmful than CO2. Bitcoin miners capture it, burn it for energy, reduce emissions, and get paid. Environmental good + profit." },
-  { tag: "REASON #168", headline: "US SPOT BITCOIN ETFS HOLD ABOUT 1.24 MILLION BTC — NEARLY 6% OF ALL THE BITCOIN THAT WILL EVER EXIST", body: "Even after billions of dollars of outflows in November 2026, the 14 US spot Bitcoin ETFs still held about 1,244,000 BTC on 20 Nov. Pension funds, endowments, financial advisers, family offices and sovereign wealth funds have all bought in. The biggest pools of capital on Earth are here." },
+  { tag: "REASON #168", headline: "US SPOT BITCOIN ETFS HOLD ABOUT 1.2 MILLION BTC — ROUGHLY 5.7% OF ALL THE BITCOIN THAT WILL EVER EXIST", body: "Even after a record ~$5.8 billion of outflows in November 2026, the 14 US spot Bitcoin ETFs still held about 1,203,000 BTC on 26 Nov. Pension funds, endowments, financial advisers, family offices and sovereign wealth funds have all bought in. The biggest pools of capital on Earth are here." },
   { tag: "REASON #169", headline: "TENS OF MILLIONS OF BITCOIN ADDRESSES HOLD A BALANCE — EACH ONE A VOLUNTARY OPT-IN", body: "Each wallet represents a person, a family, a business that chose to opt into a new financial system. Voluntarily. Without anyone's permission." },
   { tag: "REASON #170", headline: "BITCOIN HAS SURVIVED EVERY 'BITCOIN IS DEAD' HEADLINE — OVER 470 OBITUARIES AND COUNTING", body: "Declared dead by mainstream media 470+ times. Each time it came back stronger. The most resilient idea in the history of technology and finance." },
   { tag: "REASON #171", headline: "THERE ARE NOW 36 CRYPTO BILLIONAIRES AND 241,700 CRYPTO MILLIONAIRES GLOBALLY — UP 40% IN ONE YEAR", body: "Henley & Partners Crypto Wealth Report 2025. Bitcoin isn't just preserving wealth — it's creating it. A new generation of financially sovereign individuals, built on conviction and patience." },
@@ -485,9 +485,9 @@ const POSTS = [
   { tag: "REASON #314", headline: "US DEBT ROSE FROM $38.1T TO $40.6T IN THE 12 MONTHS TO 29 OCT 2026 — ABOUT $6.9 BILLION A DAY", body: "That's Treasury's own Debt to the Penny data. $2.5 trillion of new debt in a single year, and someone has to pay for it — through taxes or through debasing the dollar. Bitcoin's supply grew by about 0.8% over the same period, on a schedule set in 2009." },
   { tag: "REASON #315", headline: "5 OF THE WORLD'S 29 SYSTEMICALLY IMPORTANT BANKS NOW OFFER BITCOIN CUSTODY OR TRADING — DEUTSCHE BANK SWITCHED ON CUSTODY ON 11 NOV 2026", body: "The Financial Stability Board's official list of global systemically important banks is 29 names long. Germany's largest bank now holds Bitcoin keys for institutional clients under EU MiCA rules — joining BNY, Standard Chartered, Santander and Morgan Stanley. The institutions aren't coming. They're here." },
   { tag: "REASON #316", headline: "BITCOIN CUSTODY IS NOW A FEDERALLY CHARTERED BANKING ACTIVITY — THE OCC HAS APPROVED 17 DIGITAL-ASSET BANK OR TRUST CHARTERS SINCE DEC 2025", body: "The OCC, which charters America's national banks, approved 17 digital-asset bank or trust charters in under a year. Coinbase received final approval in November 2026 and can now hold Bitcoin under federal fiduciary supervision, joining names already open including Fidelity, BitGo, Ripple, Circle and Paxos. Bitcoin firms once struggled to get a bank account. Now they are becoming banks." },
-  { tag: "REASON #317", headline: "STRATEGY NOW HOLDS 850,849 BTC — MORE THAN 4% OF ALL THE BITCOIN THAT WILL EVER EXIST", body: "Its 16 Nov 2026 SEC filing shows another 485 BTC bought from 9 to 15 Nov at an average of $68,887 — after 1,036 BTC the week before — while the market was falling. One public company owns over 1 in every 25 coins that can ever be mined. The 21 million cap makes every one of those coins a permanent subtraction from what's left." },
+  { tag: "REASON #317", headline: "STRATEGY NOW HOLDS 851,305 BTC — MORE THAN 4% OF ALL THE BITCOIN THAT WILL EVER EXIST", body: "Its 23 Nov 2026 SEC filing shows another 457 BTC bought from 16 to 22 Nov at an average of $64,898 — after 485 BTC the week before — while the market was falling. One public company owns over 1 in every 25 coins that can ever be mined. The 21 million cap makes every one of those coins a permanent subtraction from what's left." },
   { tag: "REASON #318", headline: "BITCOIN DIFFICULTY DROPPED 9.1% ON 14 NOV 2026 — AND THE NETWORK STILL HASHES AT ABOUT 965 EXAHASHES A SECOND, WITH NO ONE IN CHARGE", body: "When the price falls and weaker miners switch off, blocks slow down — so every 2,016 blocks the protocol retunes itself to bring them back to ~10 minutes. The 14 Nov cut took difficulty from 148.36T to 134.82T; the issuance schedule didn't budge. The network still runs at nearly 1,000 exahashes per second. A monetary system that self-heals without anyone in charge." },
-  { tag: "REASON #319", headline: "OVER 20.11 MILLION BITCOIN HAVE NOW BEEN MINED — FEWER THAN 890,000 ARE LEFT, AND THEY'LL TRICKLE OUT OVER THE NEXT 114 YEARS", body: "About 95.8% of all Bitcoin that will ever exist is already in circulation. The rest arrives on a fixed, falling schedule that halves roughly every four years until around 2140. No central bank can say what its money supply will be next year. Bitcoin can tell you to the satoshi for the next century." },
+  { tag: "REASON #319", headline: "OVER 20.11 MILLION BITCOIN HAVE NOW BEEN MINED — FEWER THAN 881,000 ARE LEFT, AND THEY'LL TRICKLE OUT OVER THE NEXT 114 YEARS", body: "About 95.8% of all Bitcoin that will ever exist is already in circulation. The rest arrives on a fixed, falling schedule that halves roughly every four years until around 2140. No central bank can say what its money supply will be next year. Bitcoin can tell you to the satoshi for the next century." },
   { tag: "REASON #320", headline: "BTC IS TRADING BELOW ITS 200-WEEK MOVING AVERAGE (~$68K) — BEFORE 2026, EVERY WEEKLY CLOSE BELOW IT WAS AT LEAST 2.8x HIGHER TWO YEARS LATER", body: "In Kraken's weekly price data, closes below the 200-week average came in March 2020 and through 2022–23. Two years on, every one of them was worth between 2.8x and 7.6x more. The past is no promise — but the 200-week line has marked where patient people quietly stack sats while everyone else panics." },
   { tag: "REASON #321", headline: "AI AGENTS CAN NOW PAY FOR INFERENCE IN BITCOIN — AFTER ONE APP BLOCKED $323 MILLION IN CARD FRAUD IN JUST A FEW DAYS", body: "In late August 2026, OpenCode's CEO posted a Stripe dashboard showing $323 million in blocked card fraud over a few days — the cost of selling irreversible compute on a reversible payment rail. On 12 Nov, Lightning Labs released pi402, so a coding agent can pay per request over Lightning, with no account, API key or credit card. Software is already paying software, in sats." },
   { tag: "REASON #322", headline: "A HARDWARE WALLET IS ONLY AS TRUSTWORTHY AS THE PATH IT TOOK TO REACH YOU — TREZOR FOUND SPY IMPLANTS IN THREE DEVICES AND CUT 80% OF ITS RESELLERS", body: "In Nov 2026 Trezor confirmed three Safe 5 wallets from reseller CryptoBilis had hidden boards that copied recovery phrases and tried to send them over the mobile network. Firmware 2.13.1 stops the implants that were found, and Trezor cut its reseller network by about 80%. Self-custody is the point of Bitcoin — so buy direct from the maker, verify the device, and never let anyone else see your seed words." },
@@ -503,6 +503,16 @@ const POSTS = [
   { tag: "REASON #332", headline: "UK INFLATION ROSE TO 3.6% IN OCT 2026 — £1 FROM JAN 2009, WHEN BITCOIN LAUNCHED, NOW BUYS WHAT 59P DID THEN", body: "The ONS release on 18 Nov put the CPI index at 144.9, up from 84.9 in January 2009 — prices up 71%, while the Bank of England's target is 2% a year. Every year the pound buys less, by design. Bitcoin's supply schedule hasn't changed once since 2009, and no committee can change it." },
   { tag: "REASON #333", headline: "BITCOIN'S SECURITY HAPPENS IN THE OPEN — A NODE-STALL BUG FOUND BY AN AI SCAN WAS FIXED, SHIPPED IN 3 RELEASE LINES, THEN PUBLISHED ON 20 NOV 2026", body: "CVE-2026-117348 let a peer briefly stall a node. An automated LLM scan flagged it on 8 Jul; a fix was merged on 6 Aug; Bitcoin Core 32.1, 31.3 and 30.5 shipped it; the full write-up went public on 20 Nov, 135 days after the first report. No funds at risk, no secret patches. Try reading your bank's bug reports." },
   { tag: "REASON #334", headline: "LEVERAGE GETS LIQUIDATED — BITCOIN IN YOUR OWN WALLET DOESN'T. $1.8 BILLION OF LEVERAGED CRYPTO BETS WERE WIPED OUT IN 24 HOURS ON 21 NOV 2026", body: "As BTC slid to about $55,100, CoinGlass data showed $1.8 billion of leveraged positions force-closed — $1.3 billion (about 72%) of them bets on higher prices. Nobody holding Bitcoin outright in their own wallet got a margin call. The price fell; their coins stayed exactly where they were. Skip the leverage, hold the asset, and a bad week is just a bad week." },
+  { tag: "REASON #335", headline: "BANKS FOLLOW THEIR CUSTOMERS — ISRAEL DISCOUNT BANK SWITCHED ON BITCOIN ON 26 NOV 2026. WITH LEUMI DUE IN 2027, 44% OF ISRAEL'S BANK ASSETS ARE IN", body: "Bitcoin never needed a bank's permission — but banks need Bitcoin to keep their customers. Discount (15% of Israel's banking assets) now lets clients buy, hold and sell BTC in its app. Leumi, the largest (29%), plans its service for early 2027. The catch: Discount's coins can't be withdrawn to your own wallet. A bank is a fine on-ramp. Your own keys are the destination." },
+  { tag: "REASON #336", headline: "SCARCITY IS A POLICY NOBODY CAN AMEND — A BILL TO LOCK US GOVERNMENT BITCOIN AWAY FOR 20 YEARS REACHED THE HOUSE FLOOR ON 24 NOV 2026", body: "H.R. 8957 cleared committee 28–21. Reserve bitcoin could not be 'sold, swapped, auctioned, encumbered, or otherwise disposed of' for at least 20 years. By then, on Bitcoin's fixed schedule, about 20.97 million of the 21 million coins — 99.9% — will already exist. It still needs the House, the Senate and a signature. But the world's largest economy is debating a 20-year hold." },
+  { tag: "REASON #337", headline: "ADOPTION STARTS WITH PEOPLE, THEN THE LAW CATCHES UP — UKRAINE, 7TH OF 117 COUNTRIES FOR CRYPTO USE, VOTED 271–8 TO LEGALISE IT ON 25 NOV 2026", body: "Ukrainians used crypto long before Kyiv wrote rules for it — Chainalysis's 2026 adoption index ranks the country 7th in the world. Once signed, the law takes effect in July 2027 with an 18% income tax plus a 5% military levy. Its backers estimate up to ₴15 billion (about $330 million) a year in revenue. Governments that ignored Bitcoin are now writing it into the tax code." },
+  { tag: "REASON #338", headline: "BITCOIN IS A BEARER ASSET THAT FITS ANY WRAPPER — SWITZERLAND'S FIRST SPOT BITCOIN FUND BEGAN TRADING ON 26 NOV 2026", body: "BIT Asset Management's FINMA-approved BBIT listed on SIX Swiss Exchange with 350 BTC in cold storage at AMINA Bank, for institutions whose rules only allow regulated funds. Malaysia's first spot Bitcoin ETF is set to list on 2 Dec. One open network, packaged for every rulebook — while US spot ETFs already hold about 5.7% of all the Bitcoin that will ever exist." },
+  { tag: "REASON #339", headline: "NO PRICE DROP CAN MINT ONE EXTRA COIN — BTC SITS ~30% BELOW JPMORGAN'S ~$86K PRODUCTION-COST ESTIMATE, YET DIFFICULTY ROSE 7.6% ON 27 NOV 2026", body: "Gold miners dig more when the price rises. Bitcoin miners just compete harder for the same fixed reward. JPMorgan called 'capitulation' on 25 Nov, citing Strategy's record-low 0.88x NAV multiple. Two days later the retarget took difficulty from 134.82T to 145.09T — about 1,040 exahashes a second of security. Supply doesn't respond to price, panic or analysts." },
+  { tag: "REASON #340", headline: "THE BASE IS BUILT WHEN MOST HOLDERS ARE UNDERWATER — A RECORD 11.6 MILLION BTC, ABOUT 58% OF SUPPLY, WAS AT A LOSS AFTER THE DROP TO ~$55K", body: "Glassnode data (CoinDesk, 24 Nov 2026). The last times this many coins were underwater — Dec 2018, Mar 2020, Nov 2022 — were major lows; two years later BTC's weekly close on Kraken was 5.8x, 7.6x and 5.7x higher. Only holders of 100–10,000 BTC were accumulating. Coins move from the impatient to the patient. The past is no promise." },
+  { tag: "REASON #341", headline: "MOST QUANTUM RISK IS IN YOUR OWN HANDS — ~64% OF BITCOIN HAS NEVER SHOWN ITS PUBLIC KEY, AND 73% OF THE 7.16M 'EXPOSED' BTC IS FROM ADDRESS REUSE", body: "A reproducible census posted to the Delving Bitcoin forum on 18 Nov 2026 counted 7,164,754 BTC (35.6% of supply) behind keys already visible on-chain, close to Glassnode's 7.12 million. A visible key lets no one take coins today, and quantum-resistant upgrades (BIP 360, 361, 362) are debated in the open. Use a fresh address every time. Hold your own keys." },
+  { tag: "REASON #342", headline: "BITCOIN MINING TURNS ELECTRICITY INTO MONEY AND HEAT — CANAAN'S NORDIC HASH-TO-HEAT NETWORK HIT ~12 MW ON 25 NOV 2026, ENOUGH FOR ~8,000 HOMES", body: "Two repeat customers ordered 430 more water-cooled miners that make ~80°C water for district heating, replacing heat from burning fuel. 12 MW across ~8,000 homes is about 1.5 kW of continuous heat per home. A boiler gives you heat. A miner gives you the same heat and pays you in sats — and it can throttle down when power prices spike." },
+  { tag: "REASON #343", headline: "BITCOIN'S RULES CAN'T BE HIJACKED, ONLY ITS PLUMBING — A 20 NOV 2026 ATTACK DIVERTED UP TO 1.9 EH/S (~0.2% OF THE NETWORK), AND THE FIX IS FREE", body: "Braiins found attackers forging internet routes to steer miners on old, unencrypted Stratum V1 links to an imposter pool — 1,050 to 1,600 sites at a time. They skimmed some miners' rewards, but no coins from anyone's wallet and not one consensus rule. The fix — Stratum V2, or V1 over verified TLS — is open-source. Weak spots get found, published and patched in public." },
+  { tag: "REASON #344", headline: "NEW SUPPLY HALVES AGAIN IN ~500 DAYS — 450 TO 225 BTC A DAY BY ABOUT APRIL 2028. IN ONE WEEK OF NOV 2026, STRATEGY ALONE BOUGHT 457 BTC", body: "That's a full day of new coins, bought by one company. Block 1,050,000 cuts the mining reward from 3.125 to 1.5625 BTC. With 71,826 blocks to go from block 978,174 (30 Nov 2026), that's about 499 days at ten minutes a block. The schedule was written in 2009 and no one can move it. Demand can rise. Supply can't." },
 ];
 
 POSTS.forEach((p, i) => { p.scheme = i % 4; });
@@ -690,23 +700,23 @@ function ValueTile() {
   );
 }
 
-// On-chain snapshot: values as of 16 Nov 2026 (bitcoin-data.com / BGeometrics free delayed data). Update periodically.
-const METRICS_ASOF = "16 Nov 2026";
+// On-chain snapshot: values as of 23 Nov 2026 (bitcoin-data.com / BGeometrics free delayed data). Update periodically.
+const METRICS_ASOF = "23 Nov 2026";
 const METRICS = [
   {
-    label: "TMMP", value: "$78.5K", subtitle: "True Market Mean Price",
+    label: "TMMP", value: "$77.8K", subtitle: "True Market Mean Price",
     desc: "Average on-chain cost basis for active investors using Cointime Economics. Price below it = the average active investor is underwater.",
-    rows: [{ l: "Realized Price", v: "~$53.6K", a: G4 }, { l: "STH Cost Basis", v: "~$74.3K", a: G4 }, { l: "Signal", v: "BELOW ACTIVE COST BASIS", a: O }],
+    rows: [{ l: "Realized Price", v: "~$53.1K", a: G4 }, { l: "STH Cost Basis", v: "~$72.6K", a: G4 }, { l: "Signal", v: "BELOW ACTIVE COST BASIS", a: O }],
     accent: E, source: "bitcoin-data.com",
   },
   {
-    label: "MVRV", value: "1.21", subtitle: "Market Value to Realized Value",
+    label: "MVRV", value: "1.15", subtitle: "Market Value to Realized Value",
     desc: "Below 1.0 = historically the best buying opportunities; above 3.7 = overheated. Low-range today, far below cycle-top levels.",
-    rows: [{ l: "Overvalued", v: "> 3.7", a: G3 }, { l: "Undervalued", v: "< 1.0", a: E }, { l: "Current", v: "1.21 — LOW RANGE", a: O }],
+    rows: [{ l: "Overvalued", v: "> 3.7", a: G3 }, { l: "Undervalued", v: "< 1.0", a: E }, { l: "Current", v: "1.15 — LOW RANGE", a: O }],
     accent: O, source: "bitcoin-data.com",
   },
   {
-    label: "NUPL", value: "0.17", subtitle: "Net Unrealized Profit/Loss",
+    label: "NUPL", value: "0.13", subtitle: "Net Unrealized Profit/Loss",
     desc: "Measures the overall profit or loss of all BTC holders. Near zero = capitulation zone where cycles historically bottom; above 0.75 = euphoria.",
     rows: [{ l: "Euphoria", v: "> 0.75", a: G3 }, { l: "Capitulation", v: "< 0.0", a: E }, { l: "Current", v: "HOPE / FEAR", a: O }],
     accent: E, source: "bitcoin-data.com",
@@ -718,15 +728,15 @@ const METRICS = [
     accent: O, source: "bitcoin-data.com",
   },
   {
-    label: "MVRV Z", value: "0.37", subtitle: "MVRV Z-Score",
+    label: "MVRV Z", value: "0.26", subtitle: "MVRV Z-Score",
     desc: "Standard deviation of MVRV from mean. Green zone (< 0.5) has historically marked generational buying opportunities; > 7 marks tops.",
     rows: [{ l: "Overheated", v: "> 7.0 (red)", a: G3 }, { l: "Opportunity", v: "< 0.5 (green)", a: E }, { l: "Current", v: "IN THE GREEN ZONE", a: O }],
     accent: E, source: "bitcoin-data.com",
   },
   {
-    label: "STH-MVRV", value: "0.87", subtitle: "Short-Term Holder MVRV",
+    label: "STH-MVRV", value: "0.84", subtitle: "Short-Term Holder MVRV",
     desc: "Price vs cost basis of recent buyers (< 155 days). Below 1.0 means new investors are underwater — a classic accumulation signal.",
-    rows: [{ l: "STH Cost Basis", v: "~$74.3K", a: G4 }, { l: "Price (16 Nov)", v: "~$64.8K", a: O }, { l: "STH P/L", v: "~13% UNDERWATER", a: E }],
+    rows: [{ l: "STH Cost Basis", v: "~$72.6K", a: G4 }, { l: "Price (23 Nov)", v: "~$61.3K", a: O }, { l: "STH P/L", v: "~16% UNDERWATER", a: E }],
     accent: O, source: "bitcoin-data.com",
   },
 ];
@@ -951,7 +961,7 @@ function MR({ label, value, accent }) {
 /* Santostasi power law: fair value = 1.0117e-17 × (days since genesis)^5.82; support ≈ 0.42 × fair value */
 const GENESIS_MS = Date.UTC(2009, 0, 3);
 const powerLawFair = (t = Date.now()) => 1.0117e-17 * Math.pow((t - GENESIS_MS) / 86400000, 5.82);
-const MA200_USD = 68400; // 200-week moving average, 23 Nov 2026 (last 200 completed Kraken weekly closes)
+const MA200_USD = 68500; // 200-week moving average, 30 Nov 2026 (last 200 completed Kraken weekly closes)
 const fmtK = (v) => "$" + (v >= 1000 ? Math.round(v / 1000) + "K" : Math.round(v));
 const fmtPctSigned = (v) => `${v >= 0 ? "+" : ""}${Math.round(v)}%`;
 
@@ -1068,7 +1078,7 @@ const MODEL_VIEWS = [
     label: "200-Week Moving Average",
     source: "BTC has never closed a cycle below it",
     stats: [
-      { l: "200W MA", v: "~$68.4K", a: E },
+      { l: "200W MA", v: "~$68.5K", a: E },
       { l: "Price", v: "LIVE", a: O },
       { l: "Multiple", v: "LIVE", a: G4 },
       { l: "Signal", v: "LIVE", a: "#00CC66" },
@@ -1079,7 +1089,7 @@ const MODEL_VIEWS = [
     label: "MVRV Z-Score",
     source: "On-chain: market value vs realised value",
     stats: [
-      { l: "Z-Score", v: "0.37", a: E },
+      { l: "Z-Score", v: "0.26", a: E },
       { l: "Overvalued", v: "> 7.0", a: "#FF4444" },
       { l: "Undervalued", v: "< 0.5", a: "#00CC66" },
       { l: "Signal", v: "GREEN ZONE", a: O },
@@ -1099,11 +1109,11 @@ const MODEL_VIEWS = [
   },
   {
     label: "XAU/BTC Ratio — Gold vs Bitcoin",
-    source: "Gold priced in BTC — down ~99.2% since 2013",
+    source: "Gold priced in BTC — down ~99.1% since 2013",
     stats: [
       { l: "2013", v: "7.2 BTC/oz", a: "#FFD700" },
-      { l: "Nov 2026", v: "0.059 BTC/oz", a: O },
-      { l: "Decline", v: "-99.2%", a: "#FF4444" },
+      { l: "Nov 2026", v: "0.062 BTC/oz", a: O },
+      { l: "Decline", v: "-99.1%", a: "#FF4444" },
       { l: "Verdict", v: "BTC WINS", a: "#00CC66" },
     ],
     render: "xaubtc",
@@ -1240,9 +1250,9 @@ function RainbowSVG() {
 
 function MA200SVG() {
   const w = 300, h = 120;
-  // Year-end closes / 200-week MA (2015–2025), last point = 23 Nov 2026 (Kraken weekly data)
-  const priceData = [310,960,13900,3700,7200,29000,47500,16500,42800,94400,87500,61600];
-  const maData = [280,420,2200,5800,4500,6800,17500,24000,30000,43000,57100,68400];
+  // Year-end closes / 200-week MA (2015–2025), last point = 30 Nov 2026 (Kraken weekly data)
+  const priceData = [310,960,13900,3700,7200,29000,47500,16500,42800,94400,87500,59300];
+  const maData = [280,420,2200,5800,4500,6800,17500,24000,30000,43000,57100,68500];
   const maxP = 100000;
   const toY = (v) => h - 8 - (Math.log10(Math.max(v, 1)) / Math.log10(maxP)) * (h - 16);
   const pricePts = priceData.map((v, i) => `${(i / (priceData.length - 1)) * w},${toY(v)}`);
@@ -1270,7 +1280,7 @@ function MVRVBars() {
     { y: "2016", z: 0.8 }, { y: "2017", z: 9.5 }, { y: "2018", z: 0.1 },
     { y: "2019", z: 2.5 }, { y: "2020", z: 3.8 }, { y: "2021", z: 7.2 },
     { y: "2022", z: -0.5 }, { y: "2023", z: 1.8 }, { y: "2024", z: 3.2 },
-    { y: "2025", z: 2.4 }, { y: "2026", z: 0.37 },
+    { y: "2025", z: 2.4 }, { y: "2026", z: 0.26 },
   ];
   const w = 300, h = 120;
   const maxZ = 10, minZ = -1;
@@ -1330,7 +1340,7 @@ function XAUBTCLine() {
     { y: "2014", r: 2.4 }, { y: "2015", r: 4.5 }, { y: "2016", r: 1.35 },
     { y: "2017", r: 0.093 }, { y: "2018", r: 0.34 }, { y: "2019", r: 0.20 },
     { y: "2020", r: 0.065 }, { y: "2021", r: 0.039 }, { y: "2022", r: 0.11 },
-    { y: "2023", r: 0.048 }, { y: "2024", r: 0.028 }, { y: "2025", r: 0.030 }, { y: "2026", r: 0.059 },
+    { y: "2023", r: 0.048 }, { y: "2024", r: 0.028 }, { y: "2025", r: 0.030 }, { y: "2026", r: 0.062 },
   ];
   const w = 300, h = 120;
   // Log scale so the decline from 200 → 0.03 is visible
