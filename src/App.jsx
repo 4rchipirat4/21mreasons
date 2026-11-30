@@ -1380,7 +1380,7 @@ function XAUBTCLine() {
       })}
       {/* Annotations */}
       <text x="14" y="12" fill={G2} fontSize="6" fontFamily="monospace">XAU/BTC Ratio — Gold priced in Bitcoin (log scale)</text>
-      <text x={w - 4} y="18" fill="#FFD700" fontSize="6" fontFamily="monospace" textAnchor="end">200 BTC/oz → 0.05 BTC/oz</text>
+      <text x={w - 4} y="18" fill="#FFD700" fontSize="6" fontFamily="monospace" textAnchor="end">200 BTC/oz → 0.06 BTC/oz</text>
       <text x={w - 4} y="26" fill="#FF4444" fontSize="5.5" fontFamily="monospace" textAnchor="end">↓ 99.97% decline</text>
     </svg>
   );
